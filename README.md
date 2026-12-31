@@ -1,19 +1,18 @@
-# To-Do List Application (Module 2)
+# To-Do List App
 
-Built for **Codomax Digital Solutions — Full Stack Web Development Internship (Week 2)**.
+Week 2 project for the Codomax Digital Solutions Full Stack Web Development internship. Built with HTML, CSS, and vanilla JavaScript.
 
-## Features
-- Add new tasks via input box and **Add** button (or Enter key)
-- Mark tasks as complete or active
-- Delete individual tasks
-- Filter by **All**, **Active**, or **Completed**
-- Clear all completed tasks
-- Automatic browser persistence with `localStorage` (tasks remain after refresh)
+## What it does
+- Add tasks with the Add button or Enter key
+- Toggle tasks between active and completed
+- Delete single tasks or clear all completed ones
+- Filter by All, Active, or Completed
+- Saves tasks in `localStorage` so they stay after refreshing
 
 ## Files
 - `index.html`
 - `style.css`
 - `script.js`
 
-## How to Run
-Open `index.html` in any modern web browser.
+## Running it
+Open `index.html` in any browser.
